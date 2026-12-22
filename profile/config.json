@@ -1,0 +1,87 @@
+{
+  "username": "the-asad",
+  "headerName": "ASAD",
+  "fullName": "Mohammad Asad Saifi",
+  "role": "AI engineer building LLM apps that show their evidence",
+  "location": "Dehradun, India",
+  "education": "B.Tech CSE (AI & ML), UPES",
+  "status": "Open to AI engineer roles",
+  "email": "",
+  "photoCrop": { "left": 118, "top": 48, "size": 664 },
+  "about": [
+    { "message": "built ForgeAI, an agent factory that writes and freezes its own tests", "date": "Dec 2026" },
+    { "message": "shipped ResearchLens AI: cited research chat and claim checking", "date": "Dec 2026" },
+    { "message": "trained XGBoost and LSTM air-quality models, explained them with SHAP", "date": "Aug 2026" },
+    { "message": "completed the IBM SkillsBuild summer internship project", "date": "Jul 2026" },
+    { "message": "submitted AI/ML internship projects at ShadowFox", "date": "Jul 2025" },
+    { "message": "init: created github.com/the-asad", "date": "Jun 2023" }
+  ],
+  "stack": [
+    { "name": "Python", "logo": "Python" },
+    { "name": "Gemini API", "logo": "Google Gemini" },
+    { "name": "TensorFlow", "logo": "TensorFlow" },
+    { "name": "scikit-learn", "logo": "scikit-learn" },
+    { "name": "XGBoost", "logo": "tree" },
+    { "name": "YOLOv8", "logo": "Ultralytics" },
+    { "name": "pandas", "logo": "pandas" },
+    { "name": "Pytest", "logo": "Pytest" },
+    { "name": "FastAPI", "logo": "FastAPI" },
+    { "name": "Pydantic", "logo": "Pydantic" },
+    { "name": "TypeScript", "logo": "TypeScript" },
+    { "name": "Next.js", "logo": "Next.js" },
+    { "name": "React", "logo": "React" },
+    { "name": "PostgreSQL", "logo": "PostgreSQL" },
+    { "name": "Supabase", "logo": "Supabase" },
+    { "name": "Streamlit", "logo": "Streamlit" }
+  ],
+  "projects": [
+    {
+      "title": "ForgeAI",
+      "url": "https://github.com/the-asad/ForgeAI",
+      "description": "Turns a brief and documents into a tested agent and rejects fixes that hurt it.",
+      "metric": "96% / 94%",
+      "metricLabel": "tests passed by its two demo agents",
+      "language": "Python",
+      "tags": ["agents", "LLM evals", "RAG"]
+    },
+    {
+      "title": "ResearchLens AI",
+      "url": "https://github.com/the-asad/ResearchLens-AI",
+      "description": "Research assistant that cites its evidence, checks claims, and says when it cannot answer.",
+      "metric": "0.898 R@5",
+      "metricLabel": "retrieval, own 13-paper benchmark",
+      "language": "TypeScript",
+      "tags": ["RAG", "pgvector", "live demo"]
+    },
+    {
+      "title": "AQI Prediction v2",
+      "url": "https://github.com/the-asad/AQI-Prediction-System-v2-Explainable-AI",
+      "description": "Predicts air quality for 26 Indian cities, forecasts the next day, and explains why.",
+      "metric": "0.911 R²",
+      "metricLabel": "XGBoost, held-out test set",
+      "language": "Python",
+      "tags": ["XGBoost", "LSTM", "SHAP"]
+    },
+    {
+      "title": "Campus Lost & Found",
+      "url": "https://github.com/the-asad/UPESLOSTFOUND",
+      "description": "Recognises a found item from its photo and matches it to lost reports by text and image.",
+      "metric": "YOLOv8n",
+      "metricLabel": "object detection, runs offline",
+      "language": "Python",
+      "tags": ["vision", "Flask", "TF-IDF"]
+    }
+  ],
+  "links": [
+    { "label": "LinkedIn", "logo": "linkedin", "url": "https://www.linkedin.com/in/mohmmad-asad-saifi-216522283" },
+    { "label": "Live demo", "logo": "play", "url": "https://researchlens-ai-beta.vercel.app" },
+    { "label": "GitHub", "logo": "GitHub", "url": "https://github.com/the-asad?tab=repositories" }
+  ],
+  "stats": { "hideZeros": true, "show": 5 },
+  "languages": { "exclude": ["Jupyter Notebook"], "note": "by code size, notebooks not counted", "colors": { "Python": "#F2B134", "PLpgSQL": "#3FA796" } },
+  "loopSeconds": 13,
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
