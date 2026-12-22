@@ -26,12 +26,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 42 commits, 1 PRs, 11 repos, 18 active days, 9 languages."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 59%, Python 30%, CSS 5%, HTML 4%, PLpgSQL 2% (by code size, notebooks not counted)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 43 commits, 1 PRs, 11 repos, 18 active days, 9 languages."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 58%, Python 30%, CSS 5%, HTML 4%, PLpgSQL 2%, JavaScript 1% (by code size, notebooks not counted)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="47 contributions in the last year. Current streak 2 days. Longest streak 4 days, Aug 18 - Aug 21."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="46 contributions in the last year. Current streak 1 day. Longest streak 5 days, Aug 17 - Aug 21."></picture>
 </p>
 
 <p align="center">
